@@ -1,12 +1,12 @@
 {
   "app_version": "4.0.0",
-  "updated_at": "2026-12-16T03:29:38+08:00",
+  "updated_at": "2026-12-16T11:55:13+08:00",
   "datasets": {
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-16T03:29:38+08:00",
-      "finished_at": "2026-12-16T03:29:49+08:00",
+      "started_at": "2026-12-16T11:55:13+08:00",
+      "finished_at": "2026-12-16T11:55:27+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,9 +46,9 @@
     },
     "market": {
       "status": "success",
-      "rows": 12236,
-      "started_at": "2026-12-16T03:29:49+08:00",
-      "finished_at": "2026-12-16T03:29:57+08:00",
+      "rows": 12229,
+      "started_at": "2026-12-16T11:55:27+08:00",
+      "finished_at": "2026-12-16T11:55:34+08:00",
       "latest_date": "20261215",
       "total_cached_rows": 15560,
       "symbols": {
@@ -62,37 +62,37 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1748,
+          "rows": 1747,
           "source": "Yahoo Finance / yfinance"
         }
       },
@@ -101,8 +101,8 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-16T03:29:57+08:00",
-      "finished_at": "2026-12-16T03:30:18+08:00",
+      "started_at": "2026-12-16T11:55:34+08:00",
+      "finished_at": "2026-12-16T11:55:59+08:00",
       "latest_date": "20261215",
       "total_cached_rows": 23697,
       "indices": {
@@ -143,8 +143,8 @@
     "crowding": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-16T03:30:18+08:00",
-      "finished_at": "2026-12-16T03:30:18+08:00",
+      "started_at": "2026-12-16T11:55:59+08:00",
+      "finished_at": "2026-12-16T11:55:59+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 4,
       "skipped": true,
