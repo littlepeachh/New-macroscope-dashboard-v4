@@ -1,12 +1,12 @@
 {
   "app_version": "4.0.0",
-  "updated_at": "2026-12-17T13:45:12+08:00",
+  "updated_at": "2026-12-17T23:20:58+08:00",
   "datasets": {
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-17T13:45:12+08:00",
-      "finished_at": "2026-12-17T13:46:10+08:00",
+      "started_at": "2026-12-17T23:20:58+08:00",
+      "finished_at": "2026-12-17T23:21:16+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -30,29 +30,27 @@
             "source": "东方财富 / AKShare"
           },
           "cpi": {
-            "status": "failed",
-            "error": "所有CPI源均失败"
+            "status": "success",
+            "rows": 171,
+            "source": "东方财富 / AKShare"
           }
         },
         "messages": [
           "货币供应量: AttributeError('macro_china_money_supply 已在 1.20.42 更名为 macro_china_money_supply_em，请改用 ak.macro_china_money_supply_em；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_money_supply_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename')",
           "M2同比备用源: AttributeError('macro_china_m2_yearly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')",
           "社会融资规模: AttributeError('macro_china_shrzgm 已在 1.20.42 更名为 macro_china_social_financing，请改用 ak.macro_china_social_financing；参数与返回的列也可能有调整，用 ak.interface_info(\"macro_china_social_financing\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename')",
-          "人民银行社融存量部分年份失败: 2022: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2022ntjsj/shrzgm/index.html') | 2023: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2023ntjsj/shrzgm/index.html') | 2024: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2024ntjsj/shrzgm/index.html') | 2025: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2025ntjsj/shrzgm/index.html')",
-          "CPI: ChunkedEncodingError(ProtocolError('Response ended prematurely'))",
-          "CPI同比备用源: AttributeError('macro_china_cpi_yearly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')",
-          "CPI环比备用源: AttributeError('macro_china_cpi_monthly 已在 1.20.42 移除，原因与替代接口见更新日志 https://akshare.akfamily.xyz/changelog.html#v1-20-42')"
+          "人民银行社融存量部分年份失败: 2022: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2022ntjsj/shrzgm/index.html') | 2023: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2023ntjsj/shrzgm/index.html') | 2024: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2024ntjsj/shrzgm/index.html') | 2025: HTTPError('404 Client Error: Not Found for url: https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2025ntjsj/shrzgm/index.html')"
         ]
       },
       "cached_rows": 171
     },
     "market": {
       "status": "success",
-      "rows": 12243,
-      "started_at": "2026-12-17T13:46:10+08:00",
-      "finished_at": "2026-12-17T13:46:19+08:00",
-      "latest_date": "20261216",
-      "total_cached_rows": 15567,
+      "rows": 12250,
+      "started_at": "2026-12-17T23:21:16+08:00",
+      "finished_at": "2026-12-17T23:21:23+08:00",
+      "latest_date": "20261217",
+      "total_cached_rows": 15574,
       "symbols": {
         "000688.SH": {
           "status": "failed",
@@ -64,49 +62,49 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1749,
+          "rows": 1750,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 15567
+      "cached_rows": 15574
     },
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-17T13:46:19+08:00",
-      "finished_at": "2026-12-17T13:46:43+08:00",
-      "latest_date": "20261216",
-      "total_cached_rows": 23700,
+      "started_at": "2026-12-17T23:21:23+08:00",
+      "finished_at": "2026-12-17T23:21:47+08:00",
+      "latest_date": "20261217",
+      "total_cached_rows": 23703,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -140,18 +138,17 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23700
+      "cached_rows": 23703
     },
     "crowding": {
-      "status": "partial",
+      "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-17T13:46:43+08:00",
-      "finished_at": "2026-12-17T13:46:43+08:00",
+      "started_at": "2026-12-17T23:21:47+08:00",
+      "finished_at": "2026-12-17T23:22:03+08:00",
+      "error": "DataFetchError(\"交易拥挤度失败: 沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 沪深A股分市场实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。')\")",
+      "cached_rows": 4,
       "latest_date": "20261127",
-      "total_cached_rows": 4,
-      "skipped": true,
-      "note": "交易拥挤度仅在北京时间交易日15:20后追加，避免把盘中成交额当作收盘数据。",
-      "cached_rows": 4
+      "serving_cached_data": true
     }
   },
   "overall_status": "partial"
