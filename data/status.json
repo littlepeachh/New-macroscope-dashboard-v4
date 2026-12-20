@@ -1,12 +1,12 @@
 {
   "app_version": "4.0.0",
-  "updated_at": "2026-12-19T13:02:35+08:00",
+  "updated_at": "2026-12-20T12:53:29+08:00",
   "datasets": {
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-19T13:02:35+08:00",
-      "finished_at": "2026-12-19T13:02:50+08:00",
+      "started_at": "2026-12-20T12:53:29+08:00",
+      "finished_at": "2026-12-20T12:53:46+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -47,8 +47,8 @@
     "market": {
       "status": "success",
       "rows": 12257,
-      "started_at": "2026-12-19T13:02:50+08:00",
-      "finished_at": "2026-12-19T13:02:57+08:00",
+      "started_at": "2026-12-20T12:53:46+08:00",
+      "finished_at": "2026-12-20T12:53:53+08:00",
       "latest_date": "20261218",
       "total_cached_rows": 15581,
       "symbols": {
@@ -101,8 +101,8 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-19T13:02:57+08:00",
-      "finished_at": "2026-12-19T13:03:19+08:00",
+      "started_at": "2026-12-20T12:53:53+08:00",
+      "finished_at": "2026-12-20T12:54:16+08:00",
       "latest_date": "20261218",
       "total_cached_rows": 23706,
       "indices": {
@@ -143,8 +143,8 @@
     "crowding": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-19T13:03:19+08:00",
-      "finished_at": "2026-12-19T13:03:19+08:00",
+      "started_at": "2026-12-20T12:54:16+08:00",
+      "finished_at": "2026-12-20T12:54:16+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 4,
       "skipped": true,
