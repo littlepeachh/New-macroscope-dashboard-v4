@@ -1,12 +1,12 @@
 {
   "app_version": "4.0.0",
-  "updated_at": "2026-12-28T14:14:47+08:00",
+  "updated_at": "2026-12-29T03:24:33+08:00",
   "datasets": {
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-28T14:14:47+08:00",
-      "finished_at": "2026-12-28T14:15:04+08:00",
+      "started_at": "2026-12-29T03:24:33+08:00",
+      "finished_at": "2026-12-29T03:24:47+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,11 +46,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 12285,
-      "started_at": "2026-12-28T14:15:04+08:00",
-      "finished_at": "2026-12-28T14:15:12+08:00",
-      "latest_date": "20261224",
-      "total_cached_rows": 15609,
+      "rows": 12292,
+      "started_at": "2026-12-29T03:24:47+08:00",
+      "finished_at": "2026-12-29T03:24:55+08:00",
+      "latest_date": "20261228",
+      "total_cached_rows": 15616,
       "symbols": {
         "000688.SH": {
           "status": "failed",
@@ -62,49 +62,49 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1755,
+          "rows": 1756,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 15609
+      "cached_rows": 15616
     },
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-28T14:15:12+08:00",
-      "finished_at": "2026-12-28T14:15:38+08:00",
-      "latest_date": "20261225",
-      "total_cached_rows": 23721,
+      "started_at": "2026-12-29T03:24:55+08:00",
+      "finished_at": "2026-12-29T03:25:20+08:00",
+      "latest_date": "20261228",
+      "total_cached_rows": 23724,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -138,13 +138,13 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23721
+      "cached_rows": 23724
     },
     "crowding": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-28T14:15:38+08:00",
-      "finished_at": "2026-12-28T14:15:38+08:00",
+      "started_at": "2026-12-29T03:25:20+08:00",
+      "finished_at": "2026-12-29T03:25:20+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 4,
       "skipped": true,
